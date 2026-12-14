@@ -94,7 +94,7 @@ A deep learning project built with PyTorch to classify food images using convolu
 ## 📫 Contact
 
 - **Email:** nimapaliz223@gmail.com
-- **GitHub:** [nimpaliz236](https://github.com/nimpaliz236)
+  - **GitHub:** [nimapaliz236](https://github.com/nimapaliz236)
 
 ---
 
